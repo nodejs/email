@@ -29,6 +29,16 @@
     ]
   },
   {
+    "from": "security-anthropic",
+    "to": [
+      "duhamelantoine1995@gmail.com",
+      "matteo.collina@gmail.com",
+      "paolo@cowtech.it",
+      "ulisesgascongonzalez@gmail.com",
+      "work@rafaelgss.dev"
+    ]
+  },
+  {
     "from": "report",
     "to": [
       "benjamingr@gmail.com",
